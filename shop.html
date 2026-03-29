@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus - Shop Our Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout-container">
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">NEXUS</a>
+      <div class="desktop-menu">
+        <a href="index.html" class="menu-item">Home<span></span></a>
+        <a href="shop.html" class="menu-item">Shop<span></span></a>
+        <a href="new-arrivals.html" class="menu-item">New Arrivals<span></span></a>
+        <a href="collections.html" class="menu-item">Collections<span></span></a>
+        <a href="about.html" class="menu-item">About<span></span></a>
+        <a href="contact.html" class="menu-item">Contact<span></span></a>
+      </div>
+      <div class="navbar-actions">
+        <button class="cart-btn" aria-label="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span class="cart-badge">3</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-menu-item">Home</a>
+      <a href="shop.html" class="mobile-menu-item">Shop</a>
+      <a href="new-arrivals.html" class="mobile-menu-item">New Arrivals</a>
+      <a href="collections.html" class="mobile-menu-item">Collections</a>
+      <a href="about.html" class="mobile-menu-item">About</a>
+      <a href="contact.html" class="mobile-menu-item">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="shop-page-wrapper">
+      <div class="container shop-container">
+        
+        <!-- Header -->
+        <div class="shop-header fade-in-up">
+          <h1 class="shop-title">
+            <span class="text-gradient">Shop Our Collection</span>
+          </h1>
+          <p class="shop-subtitle">Discover the latest sneaker releases and timeless classics</p>
+        </div>
+
+        <div class="shop-layout">
+          <!-- Sidebar Filters -->
+          <aside class="shop-sidebar fade-in-left">
+            <div class="filter-card">
+              <h3 class="filter-title">Filters</h3>
+
+              <!-- Category -->
+              <div class="filter-group">
+                <h4 class="filter-group-title">Category</h4>
+                <div class="checkbox-list">
+                  <label class="checkbox-label">
+                    <input type="checkbox" checked class="custom-checkbox">
+                    <span>All</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span>Basketball</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span>Running</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span>Casual</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span>Lifestyle</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Price Range -->
+              <div class="filter-group">
+                <h4 class="filter-group-title">Price Range</h4>
+                <input type="range" min="0" max="300" value="300" class="custom-range" id="priceRange">
+                <div class="price-labels">
+                  <span>$0</span>
+                  <span id="priceVal">$300+</span>
+                </div>
+              </div>
+
+              <!-- Rating -->
+              <div class="filter-group">
+                <h4 class="filter-group-title">Rating</h4>
+                <div class="checkbox-list">
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span class="star-rating-text">★★★★★</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span class="star-rating-text">★★★★☆</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span class="star-rating-text">★★★☆☆</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span class="star-rating-text">★★☆☆☆</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" class="custom-checkbox">
+                    <span class="star-rating-text">★☆☆☆☆</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Products Setup -->
+          <div class="shop-main fade-in-right">
+            <!-- Toolbar -->
+            <div class="shop-toolbar glass-card">
+              <div class="view-toggles">
+                <button class="view-toggle-btn active" id="gridViewBtn" title="Grid view">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+                </button>
+                <button class="view-toggle-btn" id="listViewBtn" title="List view">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+                </button>
+              </div>
+
+              <div class="sort-select-wrapper">
+                <select class="sort-select">
+                  <option value="featured">Featured</option>
+                  <option value="newest">Newest</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Highest Rated</option>
+                </select>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sort-icon"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+
+            <!-- Products Grid/List Container -->
+            <div class="shop-products grid-view" id="productsContainer">
+              
+              <!-- Product 1 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1670535048348-cc772ca20bfd?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Air Jordan Retro 11" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Basketball</p>
+                  <h3 class="sp-name">Air Jordan Retro 11</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$220</p>
+                      <p class="sp-reviews">★ 4.8 (128 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0.1s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1768696082264-44f14594ca2c?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nike Vapor Max Pro" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Running</p>
+                  <h3 class="sp-name">Nike Vapor Max Pro</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$210</p>
+                      <p class="sp-reviews">★ 4.7 (95 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0.2s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1620794341491-76be6eeb6946?q=80&w=394&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Adidas Ultraboost 22" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Casual</p>
+                  <h3 class="sp-name">Adidas Ultraboost 22</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$180</p>
+                      <p class="sp-reviews">★ 4.6 (156 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 4 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0.3s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Puma RS-X Sounders" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Casual</p>
+                  <h3 class="sp-name">Puma RS-X Sounders</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$130</p>
+                      <p class="sp-reviews">★ 4.5 (87 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0.4s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1584125073721-71adc0702886?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nike Air Force 1" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Lifestyle</p>
+                  <h3 class="sp-name">Nike Air Force 1</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$110</p>
+                      <p class="sp-reviews">★ 4.9 (342 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+              <div class="shop-product-card group fade-in-up" style="animation-delay: 0.5s">
+                <div class="sp-image-container box-gradient-cyan-purple">
+                  <img src="https://images.unsplash.com/photo-1565379793984-e65b51b33b37?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Converse Chuck Taylor Pro" class="sp-image">
+                  <div class="sp-hover-overlay">
+                    <button class="sp-add-btn">Add to Cart</button>
+                  </div>
+                </div>
+                <div class="sp-info">
+                  <p class="sp-category">Lifestyle</p>
+                  <h3 class="sp-name">Converse Chuck Taylor Pro</h3>
+                  <div class="sp-footer-row">
+                    <div>
+                      <p class="sp-price">$75</p>
+                      <p class="sp-reviews">★ 4.4 (203 reviews)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="newsletter-row">
+        <div class="newsletter-text fade-in-left">
+          <div class="heading-flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-cyan"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <h3 class="newsletter-title">Stay Updated</h3>
+          </div>
+          <p class="opacity-60">Subscribe to our newsletter for exclusive drops, special offers, and early access.</p>
+        </div>
+        <form class="newsletter-form fade-in-right" id="newsletterFormShop">
+          <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+          <button type="submit" class="newsletter-submit">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </form>
+      </div>
+      
+      <div class="footer-bottom-bar">
+        <p class="copyright">© 2026 NEXUS. All rights reserved.</p>
+        <div class="payment-icons">
+          <img src="https://img.icons8.com/color/48/000000/paypal.png" alt="PayPal" class="pay-icon">
+          <img src="https://img.icons8.com/color/48/000000/mastercard.png" alt="Mastercard" class="pay-icon">
+          <img src="https://img.icons8.com/color/48/000000/visa.png" alt="Visa" class="pay-icon">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart UI -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2 class="cart-title">Your Cart</h2>
+      <button class="cart-close-btn" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="text-center opacity-60 mt-10">Your cart is empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout-btn">Checkout Now</button>
+    </div>
+  </aside>
+
+  <div class="checkout-modal" id="checkoutModal" aria-hidden="true">
+    <div class="checkout-modal-content">
+      <button class="checkout-modal-close" id="checkoutClose" aria-label="Close checkout form">&times;</button>
+      <h2>Checkout Information</h2>
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-group">
+          <label for="customerName">Full Name</label>
+          <input id="customerName" name="name" type="text" required placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+          <label for="customerPhone">Phone</label>
+          <input id="customerPhone" name="phone" type="tel" required placeholder="Enter your phone number">
+        </div>
+        <div class="form-group">
+          <label for="customerAddress">Address</label>
+          <input id="customerAddress" name="address" type="text" required placeholder="Enter your shipping address">
+        </div>
+        <div class="form-group">
+          <label for="paymentMethod">Payment Method</label>
+          <select id="paymentMethod" name="paymentMethod" required>
+            <option value="">Select a method</option>
+            <option value="card">Credit / Debit Card</option>
+            <option value="paypal">PayPal</option>
+            <option value="cod">Cash on Delivery</option>
+          </select>
+        </div>
+        <button type="submit" class="checkout-submit-btn">Place Order</button>
+      </form>
+      <div id="checkoutSuccess" class="checkout-success" hidden>
+        <h3>Order confirmed!</h3>
+        <p>Your order has been submitted successfully and you can continue browsing.</p>
+        <button id="checkoutOk">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
